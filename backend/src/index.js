@@ -8,6 +8,7 @@ import aiRoutes from './api/routes/aiRoutes.js';
 import dataRoutes from './api/routes/dataRoutes.js';
 import userRoutes from './api/routes/userRoutes.js';
 import moralisRoutes from './api/routes/moralisRoutes.js';
+import toolsRoutes from './api/routes/toolsRoutes.js';
 import { config } from './config.js';
 
 // ES module support
@@ -38,6 +39,7 @@ app.use('/api/v1/ai', aiRoutes);
 app.use('/api/v1/data', dataRoutes);
 app.use('/api/v1/user', userRoutes);
 app.use('/api/moralis', moralisRoutes);
+app.use('/api/tools', toolsRoutes);
 
 // Basic health check route
 app.get('/health', (req, res) => {
@@ -49,7 +51,8 @@ app.get('/health', (req, res) => {
             ai: '✅',
             data: '✅',
             user: '✅',
-            moralis: '✅'
+            moralis: '✅',
+            tools: '✅'
         }
     });
 });
