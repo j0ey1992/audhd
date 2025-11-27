@@ -22,6 +22,7 @@ function Header() {
     { name: 'Home', to: '/', isPage: true },
     { name: 'Whitepaper', to: '/whitepaper', isPage: true },
     { name: 'AI', to: '/ai', isPage: true },
+    { name: 'Tools', to: '/tools', isPage: true },
     { name: 'Neurodiversity', to: '/neurodiversity', isPage: true }
   ];
 

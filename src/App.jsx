@@ -15,6 +15,7 @@ import HyperFocus from './components/HyperFocus/HyperFocus';
 import CommunityReviews from './components/CommunityReviews/CommunityReviews';
 import WhitePaper from './components/WhitePaper/WhitePaper';
 import AI from './components/AI/AI';
+import ToolsHub from './components/Tools/ToolsHub';
 
 function HomePage({ showMemeTest, setShowMemeTest }) {
   return (
@@ -61,6 +62,7 @@ function App() {
             <Route path="/" element={<HomePage showMemeTest={showMemeTest} setShowMemeTest={setShowMemeTest} />} />
             <Route path="/whitepaper" element={<WhitePaper />} />
             <Route path="/ai" element={<AI />} />
+            <Route path="/tools" element={<ToolsHub />} />
             <Route path="/neurodiversity" element={<NeurodiversityAwareness />} />
           </Routes>
         </main>
